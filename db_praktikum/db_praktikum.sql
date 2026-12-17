@@ -1,0 +1,3 @@
+ALTER TABLE mahasiswa
+ADD COLUMN email VARCHAR(50) NULL,
+ADD COLUMN tanggal_lahir DATE NULL;
